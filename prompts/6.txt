@@ -1,0 +1,19 @@
+Necesito la implementación de una pantalla de aplicación Flutter para la funcionalidad de evaluación de números, siguiendo los principios de Arquitectura Limpia (Clean Architecture) y utilizando Dart 3.9+ y Flutter 3.35+.
+ 
+La implementación debe incluir lo siguiente:
+ 
+1. Un widget Scaffold como estructura principal del diseño.
+2. En el cuerpo (body) del Scaffold, un contenedor centrado que contenga:
+     - Tres widgets TextFormField o similares para que el usuario ingrese los tres números.
+     - Un widget Text principal para mostrar el resultado de la evaluación (el número mayor).
+3. Un ElevatedButton que invoque el método de evaluación al pulsarlo.
+4. Una AppBar simple con el título de la aplicación.
+ 
+Por favor, proporciona una breve explicación de la responsabilidad de cada componente e incluye fragmentos de código que ilustren su estructura. Cada componente lógico de la interfaz debe ubicarse en su propio archivo (modularidad) y estar implementado como un StatelessWidget para mejorar el rendimiento de la aplicación. Asegúrate también de que la aplicación no muestre el banner de depuración (debug banner). El archivo de la pantalla principal debe ubicarse en lib/features/evaluador/presentation/pages/evaluador_page.dart.
+ 
+Asegúrate de cumplir con las siguientes advertencias y requisitos:
+ 
+- Mantén una estructura modular basada en funcionalidades (features) y conceptos centrales (core).
+- Implementa la gestión de estado utilizando el patrón BLoC o Cubit.
+- Incluye las dependencias necesarias, como flutter_bloc.
+- Optimiza el rendimiento utilizando la palabra clave const siempre que sea aplicable.

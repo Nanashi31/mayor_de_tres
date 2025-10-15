@@ -1,0 +1,14 @@
+Necesito actualizar la clase EvaluadorPage de una aplicación Flutter que utilice Dart 3.9+ y Flutter 3.35+.
+ 
+Por favor, considera los siguientes requisitos:
+ 
+1. Modificación de la EvaluadorPage:
+     - Refactoriza la UI dividiendo los campos de entrada de números y la visualización del resultado en widgets personalizados más pequeños (StatelessWidget), asegurando que cada uno tenga una única responsabilidad.
+     - El widget para la entrada de números debe actualizar el estado del Cubit a medida que el usuario escribe.
+     - El widget para la visualización del resultado debe escuchar los cambios en el Cubit para mostrar el número mayor actualizado.
+2. Actualización de la gestión de estado:
+     - Confirma que la clase de gestión de estado ya incluye métodos para actualizar los tres números y realizar la evaluación.
+3. Explicación detallada:
+     - Para cada paso, proporciona una explicación exhaustiva de cómo estos cambios (uso de BlocBuilder o BlocListener) afectan la modularidad y el rendimiento de la aplicación.
+ 
+Entrega la guía en un formato estructurado, diferenciando claramente cada paso y su respectiva explicación. Asegúrate de que la respuesta respete los principios de Arquitectura Limpia (Clean Architecture) y siga las directrices SOLID.
